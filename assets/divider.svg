@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 14" aria-hidden="true">
+  <defs>
+    <linearGradient id="line"><stop stop-color="#5c1a29" stop-opacity="0"/><stop offset=".2" stop-color="#8a2039"/><stop offset=".52" stop-color="#c792ea"/><stop offset=".82" stop-color="#7aa2f7"/><stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/></linearGradient>
+    <linearGradient id="trail"><stop stop-color="#c792ea" stop-opacity="0"/><stop offset="1" stop-color="#ecd0f5"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#ddbbf1"/><stop offset="1" stop-color="#c792ea" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .pulse { animation: travel 4s linear infinite; }
+    @keyframes travel { from { transform: translateX(-10px); } to { transform: translateX(1300px); } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; display: none; } }
+  </style>
+  <rect y="6.5" width="1200" height="1" fill="url(#line)"/>
+  <g class="pulse"><path d="M-84 6h84v2h-84Z" fill="url(#trail)"/><circle cy="7" r="6" fill="url(#halo)"/><circle cy="7" r="1.6" fill="#f7e2ff"/></g>
+</svg>

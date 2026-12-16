@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="title desc" xml:lang="pt-BR">
+  <title id="title">Agente revisor de custos de importação</title>
+  <desc id="desc">Sessão ilustrativa. Acesso · Guardas de segurança + RLS · ok. Fontes · Documentos controlados · RAG / pgvector · ok. Revisão · Premissas fiscais, antidumping, Incoterms · ok. Auditoria · Revisão registrada para acompanhamento · ok. Testes · Verificações automatizadas · ok. CI · Integração contínua · verde. Deploy · Versão · publicado.</desc>
+  <defs>
+    <filter id="glow" x="-5%" y="-10%" width="110%" height="120%"><feGaussianBlur stdDeviation="3"/></filter>
+    <clipPath id="cmd0"><rect class="type0" x="66" y="59" width="334.8" height="30"/></clipPath>
+    <clipPath id="cmd1"><rect class="type1" x="66" y="210" width="183.60000000000002" height="30"/></clipPath>
+  </defs>
+  <style>
+    .session { animation: cycle 18s linear infinite; }
+    .type0, .type1 { transform-origin: 66px 0; }
+    .type0 { animation: typing0 18s steps(31,end) infinite; }
+    .type1 { animation: typing1 18s steps(17,end) infinite; }
+    .prompt1 { animation: next 18s step-end infinite; }
+    .end { animation: ready 18s step-end infinite; }
+    .cursor { animation: blink 1s step-end infinite; }
+    @keyframes cycle { 0%,100% { opacity: 0; } 2%,94% { opacity: 1; } }
+    @keyframes typing0 { 0%,2% { transform: scaleX(0); } 16%,100% { transform: scaleX(1); } }
+    @keyframes typing1 { 0%,47% { transform: scaleX(0); } 59%,100% { transform: scaleX(1); } }
+    @keyframes next { 0% { opacity: 0; } 46%,100% { opacity: 1; } }
+    @keyframes ready { 0% { opacity: 0; } 80%,100% { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    .row0 { animation: show0 18s linear infinite; }
+    @keyframes show0 { 0%,19% { opacity: 0; } 20%,100% { opacity: 1; } }
+    .row1 { animation: show1 18s linear infinite; }
+    @keyframes show1 { 0%,26% { opacity: 0; } 27%,100% { opacity: 1; } }
+    .row2 { animation: show2 18s linear infinite; }
+    @keyframes show2 { 0%,33% { opacity: 0; } 34%,100% { opacity: 1; } }
+    .row3 { animation: show3 18s linear infinite; }
+    @keyframes show3 { 0%,40% { opacity: 0; } 41%,100% { opacity: 1; } }
+    .row4 { animation: show4 18s linear infinite; }
+    @keyframes show4 { 0%,63% { opacity: 0; } 64%,100% { opacity: 1; } }
+    .row5 { animation: show5 18s linear infinite; }
+    @keyframes show5 { 0%,69% { opacity: 0; } 70%,100% { opacity: 1; } }
+    .row6 { animation: show6 18s linear infinite; }
+    @keyframes show6 { 0%,75% { opacity: 0; } 76%,100% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="9" y="8" width="882" height="383" rx="15" fill="none" stroke="#c792ea" opacity=".28" filter="url(#glow)"/>
+  <rect x="9" y="8" width="882" height="383" rx="15" fill="#1a1b27" stroke="#695674"/>
+  <path d="M10 52V23q0-14 14-14h852q14 0 14 14v29Z" fill="#252333"/>
+  <path d="M10 52H890" stroke="#453d52"/>
+  <circle cx="35" cy="30" r="6" fill="#ff5f56"/><circle cx="55" cy="30" r="6" fill="#ffbd2e"/><circle cx="75" cy="30" r="6" fill="#27c93f"/>
+  <text x="450" y="35" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#d0c6d7">luis@dev: ~/agentes-ia</text>
+  <g class="session" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17">
+    <text class="prompt0" x="40" y="82" fill="#c792ea">$</text>
+    <text x="66" y="82" fill="#f4eff7" clip-path="url(#cmd0)">agente revisar custo-importacao</text>
+    <g class="row0">
+      <text x="66" y="112" fill="#7aa2f7">Acesso</text><text x="175" y="112" fill="#ddd7e4">Guardas de segurança + RLS</text>
+      <path d="M455 110H714" stroke="#565f89" stroke-dasharray="2 5"/>
+      <text x="735" y="112" fill="#9ece6a">✔ ok</text>
+    </g>
+    <g class="row1">
+      <text x="66" y="140" fill="#7aa2f7">Fontes</text><text x="175" y="140" fill="#ddd7e4">Documentos controlados · RAG / pgvector</text>
+      <path d="M589 138H714" stroke="#565f89" stroke-dasharray="2 5"/>
+      <text x="735" y="140" fill="#9ece6a">✔ ok</text>
+    </g>
+    <g class="row2">
+      <text x="66" y="168" fill="#7aa2f7">Revisão</text><text x="175" y="168" fill="#ddd7e4">Premissas fiscais, antidumping, Incoterms</text>
+      <path d="M610 166H714" stroke="#565f89" stroke-dasharray="2 5"/>
+      <text x="735" y="168" fill="#9ece6a">✔ ok</text>
+    </g>
+    <g class="row3">
+      <text x="66" y="196" fill="#7aa2f7">Auditoria</text><text x="175" y="196" fill="#ddd7e4">Revisão registrada para acompanhamento</text>
+      <path d="M579 194H714" stroke="#565f89" stroke-dasharray="2 5"/>
+      <text x="735" y="196" fill="#9ece6a">✔ ok</text>
+    </g>
+    <text class="prompt1" x="40" y="242" fill="#c792ea">$</text>
+    <text x="66" y="242" fill="#f4eff7" clip-path="url(#cmd1)">pipeline publicar</text>
+    <g class="row4">
+      <text x="66" y="272" fill="#7aa2f7">Testes</text><text x="175" y="272" fill="#ddd7e4">Verificações automatizadas</text>
+      <path d="M455 270H714" stroke="#565f89" stroke-dasharray="2 5"/>
+      <text x="735" y="272" fill="#9ece6a">✔ ok</text>
+    </g>
+    <g class="row5">
+      <text x="66" y="300" fill="#7aa2f7">CI</text><text x="175" y="300" fill="#ddd7e4">Integração contínua</text>
+      <path d="M400 298H714" stroke="#565f89" stroke-dasharray="2 5"/>
+      <text x="735" y="300" fill="#9ece6a">✔ verde</text>
+    </g>
+    <g class="row6">
+      <text x="66" y="328" fill="#7aa2f7">Deploy</text><text x="175" y="328" fill="#ddd7e4">Versão</text>
+      <path d="M400 326H714" stroke="#565f89" stroke-dasharray="2 5"/>
+      <text x="735" y="328" fill="#9ece6a">✔ publicado</text>
+    </g>
+    <g class="end"><text x="40" y="368" fill="#c792ea">$</text><rect class="cursor" x="66" y="353" width="10" height="18" fill="#c792ea"/></g>
+  </g>
+</svg>

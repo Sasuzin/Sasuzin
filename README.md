@@ -1,9 +1,14 @@
+<p align="right">
+  <img alt="Português (Brasil)" src="https://img.shields.io/badge/PT--BR-Portugu%C3%AAs-c1354f?style=for-the-badge&labelColor=1a1b27"/>
+  <a href="https://github.com/Sasuzin/Sasuzin/blob/main/README.en.md"><img alt="English" src="https://img.shields.io/badge/EN-English-30363d?style=for-the-badge&labelColor=1a1b27"/></a>
+</p>
+
 <div align="center">
 
-<img width="100%" alt="Luís Felipe Galvão" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:1a1b27,45:5c1a29,100:c1354f&section=header&text=Lu%C3%ADs%20Felipe%20Galv%C3%A3o&fontSize=54&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Desenvolvedor%20Full-stack%20%C2%B7%20Agentes%20de%20IA%20e%20Automa%C3%A7%C3%A3o&descSize=18&descAlignY=58"/>
+<img width="100%" alt="Luís Felipe Galvão · Desenvolvedor Full-stack · Agentes de IA &amp; Automação" src="assets/hero-pt.svg"/>
 
 <a href="https://www.linkedin.com/in/luis-galv%C3%A3o/">
-  <img alt="Digitando" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=900&color=C792EA&center=true&vCenter=true&width=640&lines=Desenvolvedor+Full-stack;Agentes+de+IA+%26+Automa%C3%A7%C3%A3o+de+Processos;React+%C2%B7+TypeScript+%C2%B7+Next.js+%C2%B7+Supabase;LLMs+em+produ%C3%A7%C3%A3o%2C+da+arquitetura+ao+deploy"/>
+  <img alt="Agentes de IA, LLMs em produção, automação e segurança" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=900&color=C792EA&center=true&vCenter=true&width=700&lines=Construo+agentes+de+IA+que+resolvem+problemas+reais;LLMs+em+produ%C3%A7%C3%A3o+%C2%B7+RAG+%C2%B7+pgvector+%C2%B7+LLMOps;Automa%C3%A7%C3%A3o+de+ponta+a+ponta%3A+WhatsApp%2C+M365+e+CRM;React+%C2%B7+TypeScript+%C2%B7+Next.js+%C2%B7+Supabase;Seguran%C3%A7a+desde+o+primeiro+commit"/>
 </a>
 
 <br/>
@@ -15,9 +20,13 @@
 
 </div>
 
+<img width="100%" alt="" src="assets/divider.svg"/>
+
 ## 👨‍💻 Sobre mim
 
-Sou **Desenvolvedor de Software Full-stack** com **4 anos de experiência** em desenvolvimento web, sistemas corporativos e implantação de sistemas. Hoje desenvolvo e evoluo **mais de 20 sistemas internos** da HKTC (importação China–Brasil), com foco em **agentes de IA, automação de processos e segurança**, atuando da arquitetura à publicação: levantamento com as áreas, modelagem de banco, code review, testes automatizados, integração contínua e suporte.
+Sou **desenvolvedor de software full-stack** com **4 anos de experiência** em desenvolvimento web, sistemas corporativos e implantação de sistemas. Na HKTC, empresa de importação China–Brasil, desenvolvo e mantenho **mais de 20 sistemas internos**, com foco em **agentes de IA, automação de processos e segurança**.
+
+Meu trabalho começa com o levantamento de requisitos junto às áreas e segue pela arquitetura, modelagem de banco de dados, revisão de código, testes automatizados e integração contínua. Também cuido da publicação e do suporte.
 
 - 🤖 Coloco **LLMs em produção** (Claude, OpenAI, Gemini) com agentes de IA, RAG e pgvector
 - ⚡ Automatizo processos de ponta a ponta com **WhatsApp, Microsoft 365, CRM** e muito mais
@@ -41,34 +50,13 @@ const luisFelipe = {
 };
 ```
 
-<details>
-<summary><b>🌐 Read in English</b></summary>
-<br/>
-
-I'm a **Full-stack Software Developer** with **4 years of experience** in web development, enterprise systems and software rollout. I currently build and evolve **20+ internal systems** at HKTC (China–Brazil imports), focused on **AI agents, process automation and security**, working from architecture to release: requirements gathering, database modeling, code review, automated testing, CI and support.
-
-- 🤖 Shipping **LLMs in production** (Claude, OpenAI, Gemini) with AI agents, RAG and pgvector
-- ⚡ Automating end-to-end workflows across **WhatsApp, Microsoft 365 and CRM**
-- 🔐 Security first: **Row Level Security, SSO + MFA, secrets vault** and applied cryptography
-- 🧑‍🏫 Mentor at the company's **internal Academy**, teaching applied AI at work
-- 🎓 Technology degree in **Internet Systems** from Faculdade Senac
-- 🗣️ Portuguese (native) · English (advanced) · Spanish (intermediate)
-- 🌎 Open to **remote and hybrid** opportunities
-
-</details>
+<img width="100%" alt="" src="assets/divider.svg"/>
 
 ## 📈 Em números
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="25%"><h3>4 anos</h3><sub>de experiência em<br/>desenvolvimento</sub></td>
-    <td align="center" width="25%"><h3>20+</h3><sub>sistemas internos<br/>em produção</sub></td>
-    <td align="center" width="25%"><h3>13</h3><sub>sistemas ligados ao portal<br/>de melhorias</sub></td>
-    <td align="center" width="25%"><h3>21</h3><sub>certificados em IA<br/>em 2026</sub></td>
-  </tr>
-</table>
-</div>
+<img width="100%" alt="4 anos de experiência em desenvolvimento. 20+ sistemas internos em produção. 13 sistemas ligados ao portal de melhorias. 21 certificados em IA em 2026." src="assets/stats-pt.svg"/>
+
+<img width="100%" alt="" src="assets/divider.svg"/>
 
 ## 🛠️ Tech Stack
 
@@ -196,6 +184,8 @@ I'm a **Full-stack Software Developer** with **4 years of experience** in web de
   </tr>
 </table>
 
+<img width="100%" alt="" src="assets/divider.svg"/>
+
 ## 💼 Experiência
 
 ### 🏢 HKTC And Business Limited
@@ -204,6 +194,8 @@ I'm a **Full-stack Software Developer** with **4 years of experience** in web de
 #### 🔹 Analista de TI &nbsp;<code>out/2026 – atual</code>
 
 Desenvolvo e evoluo os sistemas internos da HKTC com foco em agentes de IA, automação de processos e segurança. Atuo da arquitetura à publicação, com code review, testes automatizados, integração contínua e cada entrega registrada no sistema de demandas da empresa.
+
+<p align="center"><img width="900" alt="Sessão ilustrativa do agente revisor de custos de importação, da consulta aos documentos e checagem fiscal até o CI e a publicação." src="assets/terminal-pt.svg"/></p>
 
 <table>
   <tr>
@@ -288,6 +280,8 @@ Desenvolvimento full-stack dos sistemas internos da HKTC, do levantamento com as
 
 <sub><b>Stack:</b> C# · .NET · ASP · VBScript · JavaScript · TypeScript · React · Angular · Vue.js · SQL Server · Docker · Git/GitLab · Scrum</sub>
 
+<img width="100%" alt="" src="assets/divider.svg"/>
+
 ## 🎓 Formação & Certificações
 
 <table>
@@ -320,6 +314,8 @@ Desenvolvimento full-stack dos sistemas internos da HKTC, do levantamento com as
 
 </details>
 
+<img width="100%" alt="" src="assets/divider.svg"/>
+
 ## 🗣️ Idiomas
 
 <div align="center">
@@ -327,6 +323,8 @@ Desenvolvimento full-stack dos sistemas internos da HKTC, do levantamento com as
   <img alt="Inglês" src="https://img.shields.io/badge/Ingl%C3%AAs-Avan%C3%A7ado-c792ea?style=for-the-badge&labelColor=1a1b27"/>
   <img alt="Espanhol" src="https://img.shields.io/badge/Espanhol-Intermedi%C3%A1rio-7aa2f7?style=for-the-badge&labelColor=1a1b27"/>
 </div>
+
+<img width="100%" alt="" src="assets/divider.svg"/>
 
 ## 📊 GitHub Stats
 
@@ -338,6 +336,8 @@ Desenvolvimento full-stack dos sistemas internos da HKTC, do levantamento com as
   <img alt="Stars" src="https://img.shields.io/github/stars/Sasuzin?style=for-the-badge&logo=github&logoColor=white&label=STARS&labelColor=1a1b27&color=DD6387"/>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Sasuzin&style=for-the-badge&label=PROFILE+VIEWS&color=7aa2f7"/>
 </div>
+
+<img width="100%" alt="" src="assets/divider.svg"/>
 
 ## 📬 Contato
 
@@ -356,6 +356,11 @@ Vamos conversar sobre **agentes de IA**, **automação de processos**, **Supabas
   <img alt="Snake animation dos meus commits" src="https://raw.githubusercontent.com/Sasuzin/Sasuzin/output/github-contribution-grid-snake.svg">
 </picture>
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:c1354f,55:5c1a29,100:1a1b27&section=footer"/>
+<img width="100%" alt="" src="assets/footer.svg"/>
 
 </div>
+
+<p align="right">
+  <img alt="Português (Brasil)" src="https://img.shields.io/badge/PT--BR-Portugu%C3%AAs-c1354f?style=flat-square&labelColor=1a1b27"/>
+  <a href="https://github.com/Sasuzin/Sasuzin/blob/main/README.en.md"><img alt="English" src="https://img.shields.io/badge/EN-English-30363d?style=flat-square&labelColor=1a1b27"/></a>
+</p>

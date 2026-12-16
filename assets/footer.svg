@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#1a1b27"/></linearGradient>
+    <linearGradient id="far"><stop stop-color="#5c1a29"/><stop offset=".5" stop-color="#775477"/><stop offset="1" stop-color="#373a57"/></linearGradient>
+    <linearGradient id="near" x2="0" y2="1"><stop stop-color="#8a2039"/><stop offset="1" stop-color="#5c1a29"/></linearGradient>
+    <clipPath id="frame"><rect width="1200" height="160" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .far { animation: drift 24s linear infinite; }
+    .mid { animation: drift 19s linear infinite reverse; }
+    .near { animation: drift 15s linear infinite; }
+    @keyframes drift { to { transform: translateX(-480px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="160" fill="url(#sky)"/>
+    <g class="far"><path d="M0 79 c80 -32 160 -32 240 0s160 32 240 0 c80 -32 160 -32 240 0s160 32 240 0 c80 -32 160 -32 240 0s160 32 240 0 c80 -32 160 -32 240 0s160 32 240 0V160H0Z" fill="url(#far)" stroke="#c792ea" stroke-opacity=".65"/></g>
+    <g class="mid"><path d="M0 99 c80 25 160 25 240 0s160 -25 240 0 c80 25 160 25 240 0s160 -25 240 0 c80 25 160 25 240 0s160 -25 240 0 c80 25 160 25 240 0s160 -25 240 0V160H0Z" fill="#492034" stroke="#dd6387" stroke-opacity=".48"/></g>
+    <g class="near"><path d="M0 122 c80 -17 160 -17 240 0s160 17 240 0 c80 -17 160 -17 240 0s160 17 240 0 c80 -17 160 -17 240 0s160 17 240 0 c80 -17 160 -17 240 0s160 17 240 0V160H0Z" fill="url(#near)" stroke="#c1354f"/></g>
+  </g>
+</svg>
